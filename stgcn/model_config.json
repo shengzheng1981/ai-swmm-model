@@ -1,0 +1,30 @@
+{
+  "default_model": "stgcn_depth_16",
+  "models": {
+    "stgcn_depth_16": {
+      "model_path": "stgcn_model.pth",
+      "dataset_dir": ".",
+      "sequence_length": 288,
+      "time_step_min": 5,
+      "output_type": "node",
+      "output_variable": "depth",
+      "output_unit": "m",
+      "dwf_enabled": false,
+      "monitor_nodes": [],
+      "key_nodes": [
+        "SN_001", "SN_032", "SN_031", "SN_030",
+        "SN_029", "SN_028", "SN_027", "SN_026",
+        "SN_017", "SN_016", "SN_013", "SN_035",
+        "SN_022", "SN_045", "SN_040", "SN_020"
+      ],
+      "architecture": {
+        "output_dim": 1,
+        "hidden_dim": 64,
+        "num_layers": 3,
+        "K": 3,
+        "kernel_size": 3,
+        "dropout": 0.3
+      }
+    }
+  }
+}
